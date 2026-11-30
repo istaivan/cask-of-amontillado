@@ -1,4 +1,4 @@
-﻿# --- gitrepadd ---
+# --- gitrepadd ---
 # Measured rules. Files stay on disk; they are not deleted. See D:\DPS GitRepADD\GITREPADD_PLAYBOOK.md
 node_modules/
 dist-desktop/
@@ -22,4 +22,13 @@ __pycache__/
 *.pem
 id_rsa
 id_rsa.pub
+prior versions/
+back issues/
+back-issues/early Rosebud versions/
+Claude versions (post Rosebud's 2.50)/
+Cask Of Amontillado 4.13 phase 1 escalation/
+Cask Of Amontillado 1.99K 1115am 2-8 final small fixes/
+Cask Of Amontillado 1.99K stripped of assets to steal music system/
+promo/v5.00/
+promo/v5.17/
 # --- end gitrepadd ---
