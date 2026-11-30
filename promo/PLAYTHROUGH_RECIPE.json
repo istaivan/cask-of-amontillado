@@ -1,0 +1,54 @@
+{
+  "schema": "dps-playthrough-recipe/v1",
+  "game": "Cask of Amontillado",
+  "slug": "CaskOfAmontillado",
+  "version": "5.24",
+  "genre": "dual_phase_3d_strategy",
+  "engine": "Three.js",
+  "entry": "live/index.html",
+  "recorder": "tools/record_take.mjs",
+  "musicHud": {
+    "selector": "#music-panel",
+    "titleSelector": "#track-name-display",
+    "tracksCount": 52,
+    "slotsCount": 53,
+    "audioPolicy": "Vorbis .ogg in itch/FULL zips (211.38 MB); 320kbps .mp3 masters on disk for video mux",
+    "phases": ["splash", "phase1", "cutscene", "phase2", "highscore"]
+  },
+  "controls": {
+    "titleStart": "Space",
+    "commandReference": "C",
+    "splashCycle": "X",
+    "highScores": "H",
+    "phase1MathAnswer": "1..4 / Click",
+    "phase2CameraOrbit": "ArrowKeys / Mouse Drag",
+    "phase2Zoom": "Q / E / Mouse Wheel",
+    "phase2AssignAndAttack": "B / Shift+A (ArrowLeft/Right + Enter)",
+    "phase2GarrisonManager": "G",
+    "phase2UnorthodoxDeploy": "U",
+    "phase2WineFrenzy": "W",
+    "phase2PsionicWave": "Shift+P",
+    "phase2RecallOrbit": "R",
+    "shuffleMusic": "M"
+  },
+  "presets": {
+    "full_5min_300s": {
+      "secs": 300,
+      "waypoints": 12,
+      "arc": [
+        "Phase 1: 70km Catacomb Descent, Taxicab Math [1-4] & Rank Auras",
+        "Phase 1: Psionic Range Streak, Specialty Helpers & Mk.I-XX Surface War",
+        "Phase 1: Deep Strata, 20-Species Creatures & Educational SVG Taxicab Diagram",
+        "Phase 1 Climax: 6-Helper Breakthrough & 70km Fortunato Rescue",
+        "Cutscene: The Turn Of The Screw (turnscrewbgm)",
+        "Phase 2: Distributed 3D Globe Conquest, General Assault [B] & Garrison [G]",
+        "Phase 2: Tactical RPS Formations [Shift+A] & Unorthodox Deployment [U]",
+        "Phase 2: 50% Marmaduke Balloon Hoax, 3D Cosmic Dirigible, Wine [W] & Psionic [Shift+P]",
+        "Phase 2: Orbital Retreat Arc, Kernel Recall [R], Fortunato 8X Intercept & Siege Surge",
+        "Phase 2 Climax: PLANET LIBERATED Total Victory",
+        "Title SVG Cask (v5.17), Command Reference [C] & Splash Decks",
+        "Arcade High Score Table Finale [H]"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿L3
+module=CaskOfAmontillado
+dll=D:\Dps phaser projects\Cask of Amontillado\ue5\Binaries\Win64\UnrealEditor-CaskOfAmontillado.dll
+built=2026-11-24 12:22:20Z
+engine=C:\Program Files\Epic Games\UE_5.8
+config=Development
+platform=Win64

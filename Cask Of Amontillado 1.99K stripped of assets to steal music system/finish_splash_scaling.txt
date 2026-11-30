@@ -1,0 +1,30 @@
+REMAINING SCREENS TO FIX:
+
+Phase2Combat (line ~708):
+- Change padding: 40px → 27px
+- Change overflow-y: auto → overflow: hidden
+- Convert to title + scrollContainer structure
+- Scale ALL font sizes by 0.67
+- Scale ALL padding by 0.67
+- Scale ALL borders by 0.67 (3px → 2px)
+- Scale ALL max-width by 0.67 (800px → 536px)
+- Duplicate content in scrollWrapper
+
+Phase2Strategy (line ~802):
+- Same transformations as Phase2Combat
+
+FORMULA:
+Original × 0.67 = Scaled
+48px → 32px
+40px → 27px
+30px → 20px
+28px → 19px
+25px → 17px
+24px → 16px
+20px → 13px
+18px → 12px
+17px → 11px
+16px → 11px
+15px → 10px
+3px → 2px
+800px → 536px

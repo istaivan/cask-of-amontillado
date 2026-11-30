@@ -1,0 +1,9 @@
+{
+  "name": "Cask Of Amontillado",
+  "version": "5.00",
+  "revisionLabel": "v5.00 belt: Recall Generals (R) + displayName + UE5 dual-path L3",
+  "description": "Keyboard jam fork 1.99K modernized; orbital recall; kernel-shared Phase 2 math; UE 5.8 payload.",
+  "mode": "Universal",
+  "exportDate": "2026-07-22",
+  "priorWatermarks": ["1.99K", "4.13"]
+}
