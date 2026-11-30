@@ -94,7 +94,9 @@ Drive D: does not record file ownership. Git 2.55 then says "dubious ownership",
 
 ## Additive only
 
-The job is to put the latest tree onto GitHub. It is not to clean the drive. A run may ignore an old tree so the next commit does not upload it. A run may take an already-tracked obsolete path out of the index with `git rm --cached`. Both leave the file on disk. After that index edit the tool checks that every one of those paths is still on disk, and it stops if any path is missing.
+Preservation covers the game as it sits on the drive. Source, art, zips, EXEs, and old version folders stay untouched. That rule does not freeze the utility. gitrepadd still updates itself, rewrites the gitignore block it owns, cleans the process files it created, changes the Git index, commits, and pushes.
+
+The job is to put the latest tree onto GitHub. It is not to clean the game off the drive. A run may ignore an old tree so the next commit does not upload it. A run may take an already-tracked obsolete path out of the index with `git rm --cached`. Both leave the file on disk. After that index edit the tool checks that every one of those paths is still on disk, and it stops if any path is missing.
 
 `git clean` is refused. `git rm` without `--cached` is refused. A path outside the tool's own process files cannot be deleted.
 
@@ -102,7 +104,7 @@ Process files the tool created in order to run are cleaned up on purpose, so the
 
 ## NEVER
 
-- Never delete, move, or overwrite a source file, a zip, an EXE, or a prior version on the user's drive. Skipping an upload is not permission to remove the file.
+- Never delete, move, or overwrite the game's own files on the drive: source, art, zips, EXEs, prior versions. Skipping an upload is not permission to remove them. The utility's own files, the process files it created, and the gitignore block it owns are not the game.
 - Never force-push.
 - Never delete a shipped zip, EXE, or a `prior versions` snapshot.
 - Never write a token, a password, or a `.env` into the tool folder or the game repository.
@@ -127,6 +129,8 @@ The order is gradual. Each line is one real tree, then a field note, then the ne
 | 4 | A Rider-sized tree. | Not until steps 2 and 3 have taught the tool. |
 
 ## Field notes
+
+- **2026-11-29 — preservation is the game, not a freeze on the utility.** What was wrong before: "do not delete" could be read as forbidding gitrepadd from maintaining itself, its process files, or the git index. The dictate is narrower. The game's files on the drive stay untouched. The utility still updates its own script and playbook, rewrites the gitignore block it owns, deletes the logs and temp lists it created, and pushes.
 
 - **2026-11-29 — additive only, after Cask of Amontillado.** What was wrong before: the first Cask publish committed old version folders and old promo sets, because the ignore list did not know about them. The follow-up took those paths out of the GitHub tip with `git rm --cached`. That edit is easy to misread as a delete of the source. What the disk check showed: commit `1375167` stopped tracking 581 paths, and all 581 files were still on `D:\` (0 missing, 26.6 MB of those tracked files). The old folders also still hold media that was never committed. `Claude versions (post Rosebud's 2.50)` was already an empty directory. Nothing on the drive was removed. What changed: the tool refuses `git clean` and `git rm` without `--cached`. After an index-only removal it checks that every path is still on disk and stops if one is missing. Process files the tool created are cleaned so they do not pile up: its logs, and `gitrepadd-untrack-*.txt` left in TEMP. That cleanup is part of the job. It is not a delete of source. The job is to add the latest tree to GitHub.
 
